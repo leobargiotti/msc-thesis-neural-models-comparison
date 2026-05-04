@@ -1,0 +1,230 @@
+.logfile test_pain_results_reduced.txt
+
+Anna says a plan to Luca
+Anna understands the situation
+? what does Anna feel
+.x
+
+Anna says a plan to Luca
+Anna says not talk with anyone
+Luca makes a promise to Anna
+Luca tells the plan to Maria
+Luca asks Maria not talk
+the next day Maria talks to all
+all know plan of Anna
+Anna understands the situation
+? what does Anna feel
+.x
+
+Anna says a plan to Luca
+Anna says not talk with anyone
+Luca makes a promise to Anna
+Luca tells the plan to Maria
+Luca asks Maria not talk
+the next day Maria talks to all
+all know plan of Anna
+Anna understands the situation
+Anna looks at Luca
+? what does Anna feel
+.x
+
+Anna says a plan to Luca
+Anna says not talk with anyone
+Luca makes a promise to Anna
+Luca tells the plan to Maria
+Luca asks Maria not talk
+the next day Maria talks to all
+all know plan of Anna
+Anna understands the situation
+Anna does not say a word
+Anna looks at Luca
+? what does Anna feel
+.x
+
+Anna says a plan to Luca
+Anna says not talk with anyone
+Luca makes a promise to Anna
+Luca tells the plan to Maria
+Luca asks Maria not talk
+the next day Maria talks to all
+all know plan of Anna
+Anna understands the situation
+Anna goes near Luca
+Anna does not say a word
+Anna looks at Luca
+? what does Anna feel
+.x
+
+Anna says a plan to Luca
+Anna says not talk with anyone
+Luca makes a promise to Anna
+Luca tells the plan to Maria
+Luca asks Maria not talk
+the next day Maria talks to all
+all know plan of Anna
+Anna understands the situation
+Luca avoids look of Anna
+Anna goes near Luca
+Anna does not say a word
+Anna looks at Luca
+? what does Anna feel
+.x
+
+Anna says a plan to Luca
+Anna says not talk with anyone
+Luca makes a promise to Anna
+Luca tells the plan to Maria
+Luca asks Maria not talk
+the next day Maria talks to all
+all know plan of Anna
+Anna understands the situation
+Anna sees Luca at school
+Luca avoid -s look of Anna
+Anna goes near Luca
+Anna does not say a word
+Anna looks at Luca
+? what does Anna feel
+.x
+
+Anna says a plan to Luca
+Anna says not talk with anyone
+Luca makes a promise to Anna
+Luca tells the plan to Maria
+Luca asks Maria not talk
+the next day Maria talks to all
+all know plan of Anna
+Anna hears the other people
+Anna understands the situation
+Anna sees Luca at school
+Luca avoid -s look of Anna
+Anna goes near Luca
+Anna does not say a word
+Anna looks at Luca
+? what does Anna feel
+.x
+
+Anna says a plan to Luca
+Anna says not talk with anyone
+Luca makes a promise to Anna
+Luca does not want tell a lie
+Luca tells the plan to Maria
+Luca asks Maria not talk
+the next day Maria talks to all
+all know plan of Anna
+Anna hears the other people
+Anna understands the situation
+Anna sees Luca at school
+Luca avoid -s look of Anna
+Anna goes near Luca
+Anna does not say a word
+Anna looks at Luca
+? what does Anna feel
+.x
+
+Anna says a plan to Luca
+Anna says not talk with anyone
+Luca makes a promise to Anna
+Luca thinks about plan of Anna
+Luca does not want tell a lie
+Luca tells the plan to Maria
+Luca asks Maria not talk
+the next day Maria talks to all
+all know plan of Anna
+Anna hears the other people
+Anna understands the situation
+Anna sees Luca at school
+Luca avoid -s look of Anna
+Anna goes near Luca
+Anna does not say a word
+Anna looks at Luca
+? what does Anna feel
+.x
+
+Anna says a plan to Luca
+Anna says not talk with anyone
+Luca makes a promise to Anna
+Maria asks news to Luca
+Luca thinks about plan of Anna
+Luca does not want tell a lie
+Luca tells the plan to Maria
+Luca asks Maria not talk
+the next day Maria talks to all
+all know plan of Anna
+Anna hears the other people
+Anna understands the situation
+Anna sees Luca at school
+Luca avoids look of Anna
+Anna goes near Luca
+Anna does not say a word
+Anna looks at Luca
+? what does Anna feel
+.x
+
+Anna says a plan to Luca
+Anna says not talk with anyone
+Luca makes a promise to Anna
+Maria asks many questions
+Maria asks news to Luca
+Luca thinks about plan of Anna
+Luca does not want tell a lie
+Luca tells the plan to Maria
+Luca asks Maria not talk
+the next day Maria talks to all
+all know plan of Anna
+Anna hears the other people
+Anna understands the situation
+Anna sees Luca at school
+Luca avoids look of Anna
+Anna goes near Luca
+Anna does not say a word
+Anna looks at Luca
+? what does Anna feel
+.x
+
+Anna says a plan to Luca
+Anna says not talk with anyone
+Luca makes a promise to Anna
+Luca meets Maria
+Maria asks many questions
+Maria asks news to Luca
+Luca thinks about plan of Anna
+Luca does not want tell a lie
+Luca tells the plan to Maria
+Luca asks Maria not talk
+the next day Maria talks to all
+all know plan of Anna
+Anna hears the other people
+Anna understands the situation
+Anna sees Luca at school
+Luca avoids look of Anna
+Anna goes near Luca
+Anna does not say a word
+Anna looks at Luca
+? what does Anna feel
+.x
+
+Anna is a friend of Luca
+Anna says a plan to Luca
+Anna says not talk with anyone
+Luca makes a promise to Anna
+Luca meets Maria
+Maria asks many questions
+Maria asks news to Luca
+Luca thinks about plan of Anna
+Luca does not want tell a lie
+Luca tells the plan to Maria
+Luca asks Maria not talk
+the next day Maria talks to all
+all know plan of Anna
+Anna hears the other people
+Anna understands the situation
+Anna sees Luca at school
+Luca avoids look of Anna
+Anna goes near Luca
+Anna does not say a word
+Anna looks at Luca
+? what does Anna feel
+.x
+
+
+.logfile off

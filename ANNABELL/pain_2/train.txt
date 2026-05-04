@@ -1,0 +1,46 @@
+.logfile train_pain_result.txt
+
+.f how_to.txt
+
+mother of Carlo has a vase
+the mother tells Carlo to be careful
+Carlo plays with the ball in the house
+Carlo throws the ball
+the ball hits the vase
+the vase falls
+the vase breaks
+Carlo is scared
+Carlo picks up the pieces
+Carlo tries to hide the pieces
+the mother comes home
+the mother does not see the vase
+the mother asks Carlo about the vase
+Carlo does not answer
+the mother sees the ball
+the mother understands the situation
+the mother looks at Carlo
+the mother is not angry
+Carlo sees the disappointment of the mother of Carlo
+? what does Carlo feel
+.wg Carlo
+.prw
+.pg Carlo
+.ph mother of Carlo has a vase
+.ph /mother & Carlo/the mother tells Carlo to be careful//
+.wg /Carlo/Carlo plays with the ball in the house/Carlo/
+.wg /Carlo & ball/Carlo throws the ball/ball/
+.wg /ball/the ball hits the vase/vase/
+.wg /vase/the vase breaks/vase/
+.ba
+.wg vase
+.ph when someone breaks vase of another person
+.sctx someone feels pain
+.rip
+.wg /feel//feels/
+.wg feels pain
+.drop_goal
+.rw
+
+
+.logfile off
+

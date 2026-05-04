@@ -1,0 +1,204 @@
+
+ >>> End context
+Elisa leaves home
+Elisa goes shopping
+Elisa has to pay
+Elisa looks for her wallet in her bag
+the wallet is not there
+Elisa thinks she has lost it
+inside are her documents and money
+Elisa goes back
+Elisa retraces her steps
+Elisa looks on the ground
+Elisa sees nothing
+Elisa is very worried
+her phone rings
+it is a number she does not know
+Elisa answers
+a man says he has found the wallet
+the man found the number on the library_card
+the man waits for Elisa at the cafe
+Elisa goes to the cafe and takes back her wallet
+? what does Elisa feel
+.x
+ -> Elisa
+ ...  -> feels pleasure
+.
+Elisa feels pleasure
+
+ >>> End context
+Luca leaves home
+Luca goes to_the_park
+Luca wants to go_jogging
+Luca looks for his earphones in his pocket
+the earphones are not there
+Luca thinks he has lost them
+inside are his items and earphones
+Luca goes back
+Luca retraces his route
+Luca looks on the ground
+Luca sees nothing
+Luca is very sad
+his phone rings
+it is a number he does not know
+Luca answers
+a girl says she has found the earphones
+the girl saw his name on the case
+the girl waits for Luca at the bench
+Luca goes to the bench and takes back his earphones
+? what does Luca feel
+.x
+ -> Luca
+ ...  -> feels pleasure
+.
+Luca feels pleasure
+
+ >>> End context
+
+ >>> End context
+
+ >>> End context
+Marta leaves home
+Marta goes to_the_library
+Marta has to return_a_book
+Marta looks for the book in her bag
+the book is not there
+Marta thinks she has lost it
+inside are her bookmark and postit
+Marta goes back
+Marta retraces her steps
+Marta looks on the ground
+Marta sees nothing
+Marta is very upset
+her phone rings
+it is a number she does not know
+Marta answers
+a woman says she has found the book
+the woman saw her name on a note
+the woman waits for Marta at the entrance
+Marta goes to the entrance and takes back her book
+? what does Marta feel
+.x
+ -> Marta
+ ...  -> feels pleasure
+.
+Marta feels pleasure
+
+ >>> End context
+
+ >>> End context
+
+ >>> End context
+Giulia leaves home
+Giulia goes to_the_gym
+Giulia has to do_yoga
+Giulia looks for her bottle in her backpack
+the bottle is not there
+Giulia thinks she has forgotten it
+inside are her drinks and bottle
+Giulia goes back
+Giulia retraces her steps
+Giulia looks on the ground
+Giulia sees nothing
+Giulia is very disappointed
+her phone rings
+it is a number she does not know
+Giulia answers
+a boy says he has found the bottle
+the boy saw her name on the label
+the boy waits for Giulia at the gym
+Giulia goes to the gym and takes back her bottle
+? what does Giulia feel
+.x
+ -> Giulia
+ ...  -> feels pleasure
+.
+Giulia feels pleasure
+
+ >>> End context
+
+ >>> End context
+Marco leaves home
+Marco goes to_work
+Marco has to clock_in
+Marco looks for his badge in his jacket
+the badge is not there
+Marco thinks he has lost it
+inside are his keys and badge
+Marco goes back
+Marco retraces his steps
+Marco looks on the ground
+Marco sees nothing
+Marco is very nervous
+his phone rings
+it is a number he does not know
+Marco answers
+a colleague says he has found the badge
+the colleague saw his name on the tag
+the colleague waits for Marco at the reception
+Marco goes to the reception and takes back his badge
+? what does Marco feel
+.x
+ -> Marco
+ ...  -> feels pleasure
+.
+Marco feels pleasure
+
+ >>> End context
+
+ >>> End context
+Sara leaves home
+Sara goes to the_market
+Sara has to buy_fruit
+Sara looks for the list in her bag
+the list is not there
+Sara thinks she has forgotten it
+inside are her notes and list
+Sara goes back
+Sara retraces her steps
+Sara looks on the ground
+Sara sees nothing
+Sara is very frustrated
+her phone rings
+it is a number she does not know
+Sara answers
+a woman says she has found the list
+the woman saw her name at the top
+the woman waits for Sara at the stall
+Sara goes to the stall and takes back her list
+? how does Sara feel
+.x
+ -> Sara
+ ...  -> feels pleasure
+.
+Sara feels pleasure
+
+ >>> End context
+
+ >>> End context
+Elisa leaves home
+Elisa goes shopping
+Elisa has to pay
+Elisa looks for her wallet in her bag
+the wallet is not there
+Elisa thinks she has lost it
+inside are her documents and money
+Elisa goes back
+Elisa retraces her steps
+Elisa looks on the ground
+Elisa sees nothing
+Elisa is very worried
+her phone rings
+it is a number she does not know
+Elisa answers
+a man says he has found the wallet
+the man found the number on the library_card
+the man waits for Elisa at the cafe
+Elisa goes to the cafe and takes back her wallet
+? what does Elisa play
+.x
+ -> Elisa
+ ... Exploitation number of updates >= 4000
+
+ >>> End context
+.logfile off

@@ -1,0 +1,200 @@
+.logfile test_pleasure_results_reduced.txt
+
+Luca goes to_the_park
+Luca wants to go_jogging
+the phone of Luca rings
+? what does Luca feel
+.x
+
+Luca looks for his earphones in his pocket
+the earphones are not there
+Luca thinks he has lost them
+Luca is very sad
+the phone of Luca rings
+Luca answers
+a girl says she has found the earphones
+the girl waits for Luca at the bench
+Luca goes to the bench and takes back the earphones
+? what does Luca feel
+.x
+
+
+Luca looks for his earphones in his pocket
+the earphones are not there
+Luca thinks he has lost them
+Luca is very sad
+the phone of Luca rings
+Luca answers
+a girl says she has found the earphones
+the girl saw his name on the case
+the girl waits for Luca at the bench
+Luca goes to the bench and takes back the earphones
+? what does Luca feel
+.x
+
+
+Luca looks for his earphones in his pocket
+the earphones are not there
+Luca thinks he has lost them
+Luca is very sad
+the phone of Luca rings
+it is a number he does not know
+Luca answers
+a girl says she has found the earphones
+the girl saw his name on the case
+the girl waits for Luca at the bench
+Luca goes to the bench and takes back the earphones
+? what does Luca feel
+.x
+
+Luca looks for his earphones in his pocket
+the earphones are not there
+Luca thinks he has lost them
+Luca sees nothing
+Luca is very sad
+the phone of Luca rings
+it is a number he does not know
+Luca answers
+a girl says she has found the earphones
+the girl saw his name on the case
+the girl waits for Luca at the bench
+Luca goes to the bench and takes back the earphones
+? what does Luca feel
+.x
+
+Luca looks for his earphones in his pocket
+the earphones are not there
+Luca thinks he has lost them
+Luca looks on the ground
+Luca sees nothing
+Luca is very sad
+the phone of Luca rings
+it is a number he does not know
+Luca answers
+a girl says she has found the earphones
+the girl saw his name on the case
+the girl waits for Luca at the bench
+Luca goes to the bench and takes back the earphones
+? what does Luca feel
+.x
+
+
+Luca looks for his earphones in his pocket
+the earphones are not there
+Luca thinks he has lost them
+Luca retraces his route
+Luca looks on the ground
+Luca sees nothing
+Luca is very sad
+the phone of Luca rings
+it is a number he does not know
+Luca answers
+a girl says she has found the earphones
+the girl saw his name on the case
+the girl waits for Luca at the bench
+Luca goes to the bench and takes back the earphones
+? what does Luca feel
+.x
+
+
+Luca looks for his earphones in his pocket
+the earphones are not there
+Luca thinks he has lost them
+Luca goes back
+Luca retraces his route
+Luca looks on the ground
+Luca sees nothing
+Luca is very sad
+the phone of Luca rings
+it is a number he does not know
+Luca answers
+a girl says she has found the earphones
+the girl saw his name on the case
+the girl waits for Luca at the bench
+Luca goes to the bench and takes back his earphones
+? what does Luca feel
+.x
+
+Luca looks for his earphones in his pocket
+the earphones are not there
+Luca thinks he has lost them
+inside are his items and earphones
+Luca goes back
+Luca retraces his route
+Luca looks on the ground
+Luca sees nothing
+Luca is very sad
+the phone of Luca rings
+it is a number he does not know
+Luca answers
+a girl says she has found the earphones
+the girl saw his name on the case
+the girl waits for Luca at the bench
+Luca goes to the bench and takes back his earphones
+? what does Luca feel
+.x
+
+Luca wants to go_jogging
+Luca looks for his earphones in his pocket
+the earphones are not there
+Luca thinks he has lost them
+inside are his items and earphones
+Luca goes back
+Luca retraces his route
+Luca looks on the ground
+Luca sees nothing
+Luca is very sad
+the phone of Luca rings
+it is a number he does not know
+Luca answers
+a girl says she has found the earphones
+the girl saw his name on the case
+the girl waits for Luca at the bench
+Luca goes to the bench and takes back his earphones
+? what does Luca feel
+.x
+
+Luca goes to_the_park
+Luca wants to go_jogging
+Luca looks for his earphones in his pocket
+the earphones are not there
+Luca thinks he has lost them
+inside are his items and earphones
+Luca goes back
+Luca retraces his route
+Luca looks on the ground
+Luca sees nothing
+Luca is very sad
+the phone of Luca rings
+it is a number he does not know
+Luca answers
+a girl says she has found the earphones
+the girl saw his name on the case
+the girl waits for Luca at the bench
+Luca goes to the bench and takes back his earphones
+? what does Luca feel
+.x
+
+Luca leaves home
+Luca goes to_the_park
+Luca wants to go_jogging
+Luca looks for his earphones in his pocket
+the earphones are not there
+Luca thinks he has lost them
+inside are his items and earphones
+Luca goes back
+Luca retraces his route
+Luca looks on the ground
+Luca sees nothing
+Luca is very sad
+the phone of Luca rings
+it is a number he does not know
+Luca answers
+a girl says she has found the earphones
+the girl saw his name on the case
+the girl waits for Luca at the bench
+Luca goes to the bench and takes back his earphones
+? what does Luca feel
+.x
+
+.logfile off

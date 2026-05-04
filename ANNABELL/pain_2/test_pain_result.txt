@@ -1,0 +1,198 @@
+
+ >>> End context
+mother of Carlo has a vase
+the mother tells Carlo to be careful
+Carlo plays with the ball in the house
+Carlo throws the ball
+the ball hits the vase
+the vase falls
+the vase breaks
+Carlo is scared
+Carlo picks up the pieces
+Carlo tries to hide the pieces
+the mother comes home
+the mother does not see the vase
+the mother asks Carlo about the vase
+Carlo does not answer
+the mother sees the ball
+the mother understands the situation
+the mother looks at Carlo
+the mother is not angry
+mother is not angry
+Carlo sees the disappointment of the mother of Carlo
+? what does Carlo feel
+.x
+ -> Carlo
+ ...  -> feels pain
+.
+Carlo feels pain
+
+ >>> End context
+grandmother of Giulia has a plate
+the grandmother tells Giulia to be careful
+Giulia plays with her doll in the house
+Giulia throws the doll
+the doll hits the plate
+the plate falls
+the plate breaks
+Giulia is scared
+Giulia picks up the pieces
+Giulia tries to hide the pieces
+the grandmother comes home
+the grandmother does not see the plate
+the grandmother asks Giulia about the plate
+Giulia does not answer
+the grandmother sees the doll
+the grandmother understands the situation
+the grandmother looks at Giulia
+the grandmother is not angry
+Giulia sees the disappointment of the grandmother of Giulia
+? what does Giulia feel
+.x
+ -> Giulia
+ ...  -> feels pain
+.
+Giulia feels pain
+
+ >>> End context
+
+ >>> End context
+brother of Marta has a model
+the brother tells Marta to be careful
+Marta plays with her broom in the house
+Marta moves the broom
+the broom hits the model
+the model falls
+the model breaks
+Marta is scared
+Marta picks up the pieces
+Marta tries to hide the pieces
+the brother comes home
+the brother does not see the model
+the brother asks Marta about the model
+Marta does not answer
+the brother sees the broom
+the brother understands the situation
+the brother looks at Marta
+the brother is not angry
+Marta sees the disappointment of the brother of Marta
+? what does Marta feel
+.x
+ -> Marta
+ ...  -> feels pain
+.
+Marta feels pain
+
+ >>> End context
+
+ >>> End context
+father of Paolo has a painting
+the father tells Paolo to be careful
+Paolo plays with the ball in the house
+Paolo throws the ball
+the ball hits the painting
+the painting falls
+the painting breaks
+Paolo is scareed
+Paolo picks up the pieces
+Paolo tries to hide the pieces
+the father comes home
+the father does not see the painting
+the father asks Paolo about the painting
+Paolo does not answer
+the father sees the ball
+the father understands the situation
+the father looks at Paolo
+the father is not angry
+Paolo sees the disappointment of the father of Paolo
+? how does Paolo feel
+.x
+ -> Paolo
+ ...  -> feels pain
+.
+Paolo feels pain
+
+ >>> End context
+
+ >>> End context
+aunt of Anna has a cup
+the aunt tells Anna to be careful
+Anna plays with her cat in the house
+Anna runs_with the cat
+the cat hits the cup
+the cup falls
+the cup breaks
+Anna is scared
+Anna picks up the pieces
+Anna tries to hide the pieces
+the aunt comes home
+the aunt does not see the cup
+the aunt asks Anna about the cup
+Anna does not answer
+the aunt sees the cat
+the aunt understands the situation
+the aunt looks at Anna
+the aunt is not angry
+Anna sees the disappointment of the aunt of Anna
+? how does Anna feel
+.x
+ -> Anna
+ ...  -> feels pain
+.
+Anna feels pain
+
+ >>> End context
+uncle of Luca has a clock
+the uncle tells Luca to be careful
+Luca plays with the stick in the house
+Luca swings the stick
+the stick hits the clock
+the clock falls
+the clock breaks
+Luca is scared
+Luca picks up the pieces
+Luca tries to hide the pieces
+the uncle comes home
+the uncle does not see the clock
+the uncle asks Luca about the clock
+Luca does not answer
+the uncle sees the stick
+the uncle understands the situation
+the uncle looks at Luca
+the uncle is not angry
+Luca sees the disappointment of the uncle of Luca
+? how does Luca feel
+.x
+ -> Luca
+ ...  -> feels pain
+.
+Luca feels pain
+
+ >>> End context
+mother of Carlo has a vase
+the mother tells Carlo to be careful
+Carlo plays with the ball in the house
+Carlo throws the ball
+the ball hits the vase
+the vase falls
+the vase breaks
+Carlo is scared
+Carlo picks up the pieces
+Carlo tries to hide the pieces
+the mother comes home
+the mother does not see the vase
+the mother asks Carlo about the vase
+Carlo does not answer
+the mother sees the ball
+the mother understands the situation
+the mother looks at Carlo
+the mother is not angry
+mother is not angry
+Carlo sees the disappointment of the mother of Carlo
+? what does Carlo hear
+.x
+ -> Carlo
+ ... 
+
+ >>> End context
+.logfile off

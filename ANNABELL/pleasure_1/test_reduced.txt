@@ -1,0 +1,184 @@
+.logfile test_pleasure_results_reduced.txt
+
+Marco has to take a ferry
+? how does Marco feel
+.x
+
+Marco has to take a ferry
+Marco goes to the port
+Marco tries to buy a ticket
+the ticket machine is out_of_order
+there is a long line at the counter
+Marco thinks he will miss the ferry
+the boy has an extra ticket
+boy offers the ticket of his mother to Marco
+Marco takes the ticket
+Marco gets on the ferry
+? how does Marco feel
+.x
+
+Marco has to take a ferry
+Marco goes to the port
+Marco tries to buy a ticket
+the ticket machine is out_of_order
+there is a long line at the counter
+Marco thinks he will miss the ferry
+the boy has an extra ticket
+boy offers the ticket of his mother to Marco
+Marco takes the ticket
+Marco gets on the ferry
+the ferry leaves with Marco
+? how does Marco feel
+.x
+
+Marco has to take a ferry
+Marco goes to the port
+Marco tries to buy a ticket
+the ticket machine is out_of_order
+there is a long line at the counter
+Marco thinks he will miss the ferry
+the boy has an extra ticket
+boy offers the ticket of his mother to Marco
+Marco thanks the boy
+Marco takes the ticket
+Marco gets on the ferry
+the ferry leaves with Marco
+? how does Marco feel
+.x
+
+
+Marco has to take a ferry
+Marco goes to the port
+Marco tries to buy a ticket
+the ticket machine is out_of_order
+there is a long line at the counter
+Marco thinks he will miss the ferry
+the boy has an extra ticket
+boy offers the ticket of his mother to Marco
+Marco cannot believe it
+Marco thanks the boy
+Marco takes the ticket
+Marco gets on the ferry
+the ferry leaves with Marco
+? how does Marco feel
+.x
+
+Marco has to take a ferry
+Marco goes to the port
+Marco tries to buy a ticket
+the ticket machine is out_of_order
+there is a long line at the counter
+Marco thinks he will miss the ferry
+the boy has an extra ticket
+boy offers the ticket of his mother to Marco
+the boy says it is a gift
+Marco cannot believe it
+Marco thanks the boy
+Marco takes the ticket
+Marco gets on the ferry
+the ferry leaves with Marco
+? how does Marco feel
+.x
+
+Marco has to take a ferry
+Marco goes to the port
+Marco tries to buy a ticket
+the ticket machine is out_of_order
+there is a long line at the counter
+Marco thinks he will miss the ferry
+the boy has an extra ticket
+boy offers the ticket of his mother to Marco
+Marco asks the price
+the boy says it is a gift
+Marco cannot believe it
+Marco thanks the boy
+Marco takes the ticket
+Marco gets on the ferry
+the ferry leaves with Marco
+? how does Marco feel
+.x
+
+Marco has to take a ferry
+Marco goes to the port
+Marco tries to buy a ticket
+the ticket machine is out_of_order
+there is a long line at the counter
+Marco thinks he will miss the ferry
+the boy has an extra ticket
+his mother is not leaving now
+boy offers the ticket of his mother to Marco
+Marco asks the price
+the boy says it is a gift
+Marco cannot believe it
+Marco thanks the boy
+Marco takes the ticket
+Marco gets on the ferry
+the ferry leaves with Marco
+? how does Marco feel
+.x
+
+Marco has to take a ferry
+Marco goes to the port
+Marco tries to buy a ticket
+the ticket machine is out_of_order
+there is a long line at the counter
+Marco thinks he will miss the ferry
+the boy has an extra ticket
+the boy had bought the ticket for his mother
+his mother is not leaving now
+boy offers the ticket of his mother to Marco
+Marco asks the price
+the boy says it is a gift
+Marco cannot believe it
+Marco thanks the boy
+Marco takes the ticket
+Marco gets on the ferry
+the ferry leaves with Marco
+? how does Marco feel
+.x
+
+Marco has to take a ferry
+Marco goes to the port
+Marco tries to buy a ticket
+the ticket machine is out_of_order
+there is a long line at the counter
+Marco thinks he will miss the ferry
+a boy sees Marco
+the boy has an extra ticket
+the boy had bought the ticket for his mother
+his mother is not leaving now
+boy offers the ticket of his mother to Marco
+Marco asks the price
+the boy says it is a gift
+Marco cannot believe it
+Marco thanks the boy
+Marco takes the ticket
+Marco gets on the ferry
+the ferry leaves with Marco
+? how does Marco feel
+.x
+
+
+Marco has to take a ferry
+Marco has to meet his uncle
+Marco goes to the port
+Marco tries to buy a ticket
+the ticket machine is out_of_order
+there is a long line at the counter
+Marco thinks he will miss the ferry
+a boy sees Marco
+the boy has an extra ticket
+the boy had bought the ticket for his mother
+his mother is not leaving now
+boy offers the ticket of his mother to Marco
+Marco asks the price
+the boy says it is a gift
+Marco cannot believe it
+Marco thanks the boy
+Marco takes the ticket
+Marco gets on the ferry
+the ferry leaves with Marco
+? how does Marco feel
+.x
+
+.logfile off

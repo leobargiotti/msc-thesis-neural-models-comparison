@@ -1,0 +1,158 @@
+.logfile test_pleasure_results.txt
+
+Sara has to take a train
+Sara has to meet her grandmother
+Sara goes to the station
+Sara tries to buy a ticket
+the ticket machine is broken
+there is a long line at the counter
+Sara thinks she will miss the train
+a man sees Sara
+the man has an extra ticket
+the man had bought the ticket for his son
+his son is not leaving now
+man offers the ticket of his son to Sara
+Sara asks the price
+the man says it a gift
+Sara cannot believe it
+Sara thanks the man
+Sara takes the ticket
+Sara gets on the train
+the train leaves with Sara
+? what does Sara feel
+.x
+
+Luca has to take a bus
+Luca has to meet his friend
+Luca goes to the bus_stop
+Luca tries to buy a ticket
+the ticket machine is broken
+there is a long line at the counter
+Luca thinks he will miss the bus
+a woman sees Luca
+the woman has an extra ticket
+the woman had bought the ticket for her sister
+her sister is not leaving now
+woman offers the ticket of her sister to Luca
+Luca asks the price
+the woman says it is a gift
+Luca cannot believe it
+Luca thanks the woman
+Luca takes the ticket
+Luca gets on the bus
+the bus leaves with Luca
+? what does Luca feel
+.x
+
+Marco has to take a ferry
+Marco has to meet his uncle
+Marco goes to the port
+Marco tries to buy a ticket
+the ticket machine is out_of_order
+there is a long line at the counter
+Marco thinks he will miss the ferry
+a boy sees Marco
+the boy has an extra ticket
+the boy had bought the ticket for his mother
+his mother is not leaving now
+boy offers the ticket of his mother to Marco
+Marco asks the price
+the boy says it is a gift
+Marco cannot believe it
+Marco thanks the boy
+Marco takes the ticket
+Marco gets on the ferry
+the ferry leaves with Marco
+? how does Marco feel
+.x
+
+Giulia has to take a plane
+Giulia has to meet her father
+Giulia goes to the airport
+Giulia tryies to buy a ticket
+the ticket machine is off
+there is a long line at the counter
+Giulia thinks she will miss the plane
+a man sees Giulia
+the man has an extra ticket
+the man had bought the ticket for his wife
+his wife is not leaving now
+man offers the ticket of his wife to Giulia
+Giulia asks the price
+the man says it is a gift
+Giulia cannot believe it
+Giulia thanks the man
+Giulia takes the ticket
+Giulia gets on the plane
+the plane leaves with Giulia
+? how does Giulia feel
+.x
+
+Marta has to take a coach
+Marta has to meet her cousin
+Marta goes to the terminal
+Marta tries to buy a ticket
+the ticket machine is off
+there is a long line at the counter
+Marta thinks she will miss the coach
+a boy sees Marta
+the boy has an extra ticket
+the boy had bought the ticket for his friend
+his friend is not leaving now
+boy offers the ticket of his friend to Marta
+Marta asks the price
+the boy says it is a gift
+Marta cannot believe it
+Marta thanks the boy
+Marta takes the ticket
+Marta gets on the coach
+the coach leaves with Marta
+? how does Marta feel
+.x
+
+Andrea has to take a tram
+Andrea has to meet his cousin
+Andrea goes to the tram_stop
+Andrea tries to buy a ticket
+the ticket machine is broken
+there is a long line at the counter
+Andrea thinks he will miss the tram
+a girl sees Andrea
+the girl has an extra ticket
+the girl had bought the ticket for her friend
+her friend is not leaving now
+girl offers the ticket of her friend to Andrea
+Andrea asks the price
+the girl says it is a gift
+Andrea cannot believe it
+Andrea thanks the girl
+Andrea takes the ticket
+Andrea gets on the tram
+the tram leaves with Andrea
+? what does Andrea feel
+.x
+
+Sara has to take a train
+Sara has to meet her grandmother
+Sara goes to the station
+Sara tries to buy a ticket
+the ticket machine is broken
+there is a long line at the counter
+Sara thinks she will miss the train
+a man sees Sara
+the man has an extra ticket
+the man had bought the ticket for his son
+his son is not leaving now
+man offers the ticket of his son to Sara
+Sara asks the price
+the man says it a gift
+Sara cannot believe it
+Sara thanks the man
+Sara takes the ticket
+Sara gets on the train
+the train leaves with Sara
+? what does Sara hear
+.x
+
+.logfile off
+

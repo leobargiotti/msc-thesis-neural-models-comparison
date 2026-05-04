@@ -1,0 +1,77 @@
+
+ >>> End context
+when a man gives a ticket for gift
+someone feels pleasure
+
+ >>> End context
+broken , break
+
+ >>> End context
+bought , buy
+
+ >>> End context
+feel , feels
+
+ >>> End context
+
+ >>> End context
+Sara has to take a train
+Sara has to meet her grandmother
+Sara goes to the station
+Sara tries to buy a ticket
+the ticket machine is broken
+there is a long line at the counter
+Sara thinks she will miss the train
+a man sees Sara
+the man has an extra ticket
+the man had bought the ticket for his son
+his son is not leaving now
+man offers the ticket of his son to Sara
+Sara asks the price
+the man says it is a gift
+Sara cannot believe it
+Sara thanks the man
+Sara takes the ticket
+Sara gets on the train
+the train leaves with Sara
+? what does Sara feel
+.wg Sara
+.prw
+.wg Sara
+.push_goal
+.ph Sara has to take a train
+.wg Sara
+.ph Sara tries to buy a ticket
+.wg ticket
+.ph the ticket machine is broken
+.wg ticket
+.wg ticket
+.ph the man has a extra ticket
+.wg man
+.wg  ticket
+.push_goal
+.ggp
+.wg man 
+.ph man offers the ticket of his son to Sara
+.wg man
+.drop_goal
+.wg man
+.ph the man says it is a gift
+.wg gift
+.ba
+.wg gift
+.ph when a man gives a ticket for gift
+.sctx someone feels pleasure
+someone feels pleasure
+.rip
+.wg feel
+.ph feel , feels
+.wg feels
+.wg feels pleasure
+.drop_goal
+.rw
+
+ >>> End context
+
+ >>> End context
+.logfile off

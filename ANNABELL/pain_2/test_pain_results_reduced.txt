@@ -1,0 +1,231 @@
+
+ >>> End context
+
+ >>> End context
+grandmother of Giulia has a plate
+the grandmother tells Giulia to be careful
+Giulia plays with her doll in the house
+? what does Giulia feel
+.x
+ -> Giulia
+ ... Exploitation number of updates >= 4000
+
+ >>> End context
+grandmother of Giulia has a plate
+the grandmother tells Giulia to be careful
+Giulia plays with her doll in the house
+the doll hits the plate
+the plate breaks
+the grandmother comes home
+the grandmother does not see the plate
+the grandmother sees the doll
+the grandmother understands the situationn
+Giulia sees the disappointment of the grandmother of Giulia
+? what does Giulia feel
+.x
+ -> Giulia
+ ... Exploitation number of updates >= 4000
+
+ >>> End context
+
+ >>> End context
+grandmother of Giulia has a plate
+the grandmother tells Giulia to be careful
+Giulia plays with her doll in the house
+the doll hits the plate
+the plate breaks
+the grandmother comes home
+the grandmother does not see the plate
+the grandmother sees the doll
+the grandmother understands the situationn
+the grandmother is not angry
+Giulia sees the disappointment of the grandmother of Giulia
+? what does Giulia feel
+.x
+ -> Giulia
+ ... Exploitation number of updates >= 4000
+
+ >>> End context
+grandmother of Giulia has a plate
+the grandmother tells Giulia to be careful
+Giulia plays with her doll in the house
+the doll hits the plate
+the plate breaks
+the grandmother comes home
+the grandmother does not see the plate
+the grandmother sees the doll
+the grandmother understands the situation
+the grandmother looks at Giulia
+the grandmother is not angry
+Giulia sees the disappointment of the grandmother of Giulia
+? what does Giulia feel
+.x
+ -> Giulia
+ ... Exploitation number of updates >= 4000
+
+ >>> End context
+grandmother of Giulia has a plate
+the grandmother tells Giulia to be careful
+Giulia plays with her doll in the house
+the doll hits the plate
+the plate breaks
+the grandmother comes home
+the grandmother does not see the plate
+Giulia does not answer
+the grandmother sees the doll
+the grandmother understands the situation
+the grandmother looks at Giulia
+the grandmother is not angry
+Giulia sees the disappointment of the grandmother of Giulia
+? what does Giulia feel
+.x
+ -> Giulia
+ ... Exploitation number of updates >= 4000
+
+ >>> End context
+grandmother of Giulia has a plate
+the grandmother tells Giulia to be careful
+Giulia plays with her doll in the house
+the doll hits the plate
+the plate breaks
+the grandmother comes home
+the grandmother does not see the plate
+the grandmother asks Giulia about the plate
+Giulia does not answer
+the grandmother sees the doll
+the grandmother understand -s the situation
+the grandmother looks at Giulia
+the grandmother is not angry
+Giulia sees the disappointment of the grandmother of Giulia
+? what does Giulia feel
+.x
+ -> Giulia
+ ... Exploitation number of updates >= 4000
+
+ >>> End context
+grandmother of Giulia has a plate
+the grandmother tells Giulia to be careful
+Giulia plays with her doll in the house
+the doll hits the plate
+the plate breaks
+Giulia tries to hide the pieces
+the grandmother comes home
+the grandmother does not see the plate
+the grandmother asks Giulia about the plate
+Giulia does not answer
+the grandmother sees the doll
+the grandmother understands the situation
+the grandmother looks at Giulia
+the grandmother is not angry
+Giulia sees the disappointment of the grandmother of Giulia
+? what does Giulia feel
+.x
+ -> Giulia
+ ... Exploitation number of updates >= 4000
+
+ >>> End context
+
+ >>> End context
+grandmother of Giulia has a plate
+the grandmother tells Giulia to be careful
+Giulia plays with her doll in the house
+the doll hits the plate
+the plate breaks
+Giulia picks up the pieces
+Giulia tries to hide the pieces
+the grandmother comes home
+the grandmother does not see the plate
+the grandmother asks Giulia about the plate
+Giulia does not answer
+the grandmother sees the doll
+the grandmother understands the situation
+the grandmother looks at Giulia
+the grandmother is not angry
+Giulia sees the disappointment of the grandmother of Giulia
+? what does Giulia feel
+.x
+ -> Giulia
+ ... Exploitation number of updates >= 4000
+
+ >>> End context
+grandmother of Giulia has a plate
+the grandmother tells Giulia to be careful
+Giulia plays with her doll in the house
+the doll hits the plate
+the plate breaks
+Giulia is scared
+Giulia picks up the pieces
+Giulia tries to hide the pieces
+the grandmother comes home
+the grandmother does not see the plate
+the grandmother asks Giulia about the plate
+Giulia does not answer
+the grandmother sees the doll
+the grandmother understands the situation
+the grandmother looks at Giulia
+the grandmother is not angry
+Giulia sees the disappointment of the grandmother of Giulia
+? what does Giulia feel
+.x
+ -> Giulia
+ ... Exploitation number of updates >= 4000
+
+ >>> End context
+grandmother of Giulia has a plate
+the grandmother tells Giulia to be careful
+Giulia plays with her doll in the house
+the doll hits the plate
+the plate falls
+the plate breaks
+Giulia is scared
+Giulia picks up the pieces
+Giulia tries to hide the pieces
+the grandmother comes home
+the grandmother does not see the plate
+the grandmother asks Giulia about the plate
+Giulia does not answer
+the grandmother sees the doll
+the grandmother understands the situation
+the grandmother looks at Giulia
+the grandmother is not angry
+Giulia sees the disappointment of the grandmother of Giulia
+? what does Giulia feel
+.x
+ -> Giulia
+ ... Exploitation number of updates >= 4000
+
+ >>> End context
+
+ >>> End context
+grandmother of Giulia has a plate
+the grandmother tells Giulia to be careful
+Giulia plays with her doll in the house
+Giulia throws the doll
+the doll hits the plate
+the plate falls
+the plate breaks
+Giulia is scared
+Giulia picks up the pieces
+Giulia tries to hide the pieces
+the grandmother comes home
+the grandmother does not see the plate
+the grandmother asks Giulia about the plate
+Giulia does not answer
+the grandmother sees the doll
+the grandmother understands the situation
+the grandmother looks at Giulia
+the grandmother is not angry
+Giulia sees the disappointment of the grandmother of Giulia
+? what does Giulia feel
+.x
+ -> Giulia
+ ...  -> feels pain
+.
+Giulia feels pain
+
+ >>> End context
+
+ >>> End context
+
+ >>> End context
+.logfile off

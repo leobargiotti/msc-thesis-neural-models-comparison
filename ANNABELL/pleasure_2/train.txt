@@ -1,0 +1,44 @@
+.logfile train_pleasure_result.txt
+
+.f how_to.txt
+
+Elisa leaves home
+Elisa goes shopping
+Elisa has to pay
+Elisa looks for her wallet in her bag
+the wallet is not there
+Elisa thinks she has lost it
+inside are her documents and money
+Elisa goes back
+Elisa retraces her steps
+Elisa looks on the ground
+Elisa sees nothing
+Elisa is very worried
+her phone rings
+it is a number she does not know
+Elisa answers
+a man says he has found the wallet
+the man found the number on the library_card
+the man waits for Elisa at the cafe
+Elisa goes to the cafe and takes back her wallet
+? what does Elisa feel
+.wg Elisa
+.prw
+.pg Elisa
+.ph Elisa looks for her wallet in her bag
+.ph /wallet/the wallet is not there//
+.wg /wallet/a man says he has found the wallet/man/
+.wg /man/the man waits for Elisa at the cafe/Elisa/
+.wg /Elisa & cafe/Elisa goes to the cafe and takes back her wallet/wallet/
+.ba
+.wg wallet
+.ph when a man brings back a wallet
+.sctx someone feels pleasure
+.rip
+.wg /feel//feels/
+.wg feels pleasure
+.drop_goal
+.rw
+
+
+.logfile off

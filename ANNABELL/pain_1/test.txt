@@ -1,0 +1,167 @@
+.logfile test_pain_results.txt
+
+Paolo is a friend of Federico
+Paolo says a secret to Federico
+Paolo says not talk with anyone
+Federico makes a promise to Paolo
+Federico meets Laura
+Laura asks many questions
+Laura asks news to Federico
+Federico thinks about secret of Paolo
+Federico does not want tell a lie
+Federico tells the secret to Laura
+Federico asks Laura not talk
+the next day Laura talk -s to all
+all know secret of Paolo
+Paolo hears the other people
+Paolo understands the situation
+Paolo sees Federico at school
+Federico avoids look of Paolo
+Paolo goes near Federico
+Paolo does not say a word
+Paolo looks at Federico
+? what does Paolo feel
+.x
+
+Anna is a friend of Luca
+Anna says a plan to Luca
+Anna says not talk with anyone
+Luca makes a promise to Anna
+Luca meets Maria
+Maria asks many questions
+Maria asks news to Luca
+Luca thinks about plan of Anna
+Luca does not want tell a lie
+Luca tells the plan to Maria
+Luca asks Maria not talk
+the next day Maria talks to all
+all know plan of Anna
+Anna hears the other people
+Anna understands the situation
+Anna sees Luca at school
+Luca avoids look of Anna
+Anna goes near Luca
+Anna does not say a word
+Anna looks at Luca
+? what does Anna feel
+.x
+
+Marco is a brother of Giulia
+Marco says a surprise to Giulia
+Marco says not talk with anyone
+Giulia makes a promise to Marco
+Giulia meets Sara
+Sara asks many questions
+Sara asks news to Giulia
+Giulia thinks about surprise of Marco
+Giulia does not want tell a lie
+Giulia tells the surprise to Sara
+Giulia asks Sara not talk
+the next day Sara talks to all
+all know surprise of Marco
+Marco hears the other people
+Marco understands the situation
+Marco sees Giulia at school
+Giulia avoids look of Marco
+Marco goes near Giulia
+Marco does not say a word
+Marco looks at Giulia
+? how does Marco feel
+.x
+
+Elena is a cousin of Matteo
+Elena says a project to Matteo
+Elena says not talk with anyone
+Matteo makes a promise to Elena
+Matteo meets Chiara
+Chiara asks many questions
+Chiara asks news to Matteo
+Matteo thinks about project of Elena
+Matteo does not want tell a lie
+Matteo tells the project to Chiara
+Matteo asks Chiara not talk
+the next day Chiara talks to all
+all know project of Elena
+Elena hears the other people
+Elena understands the situation
+Elena sees Matteo at school
+Matteo avoids look of Elena
+Elena goes near Matteo
+Elena does not say a word
+Elena looks at Matteo
+? what does Elena feel
+.x
+
+Davide is a teammate of Roberto
+Davide says an idea to Roberto
+Davide says not talk with anyone
+Roberto makes a promise to Davide
+Roberto meets Alice
+Alice asks many questions
+Alice asks news to Roberto
+Roberto thinks about idea of Davide
+Roberto does not want tell a lie
+Roberto tells the idea to Alice
+Roberto asks Alice not talk
+the next day Alice talks to all
+all know idea of Davide
+Davide hears the other people
+Davide understands the situation
+Davide sees Roberto at school
+Roberto avoids look of Davide
+Davide goes near Roberto
+Davide does not say a word
+Davide looks at Roberto
+? how does Davide feel
+.x
+
+Irene is a neighbor of Sofia
+Irene says a story to Sofia
+Irene says not talk with anyone
+Sofia makes a promise to Irene
+Sofia meets Martina
+Martina asks many questions
+Martina asks news to Sofia
+Sofia thinks about story of Irene
+Sofia does not want tell a lie
+Sofia tells the story to Martina
+Sofia asks Martina not talk
+the next day Martina talks to all
+all know story of Irene
+Irene hears the other people
+Irene understands the situation
+Irene sees Sofia at school
+Sofia avoids look of Irene
+Irene goes near Sofia
+Irene does not say a word
+Irene looks at Sofia
+? what does Irene feel
+.x
+
+Paolo is a friend of Federico
+Paolo says a secret to Federico
+Paolo says not talk with anyone
+Federico makes a promise to Paolo
+Federico meets Laura
+Laura asks many questions
+Laura asks news to Federico
+Federico thinks about secret of Paolo
+Federico does not want tell a lie
+Federico tells the secret to Laura
+Federico asks Laura not talk
+the next day Laura talk -s to all
+all know secret of Paolo
+Paolo hears the other people
+Paolo understands the situation
+Paolo sees Federico at school
+Federico avoids look of Paolo
+Paolo goes near Federico
+Paolo does not say a word
+Paolo looks at Federico
+? what does Paolo hear
+.x
+
+
+
+.logfile off
+

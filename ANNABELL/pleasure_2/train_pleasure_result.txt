@@ -1,0 +1,100 @@
+
+ >>> End context
+when a man brings back a wallet
+someone feels pleasure
+
+ >>> End context
+when a girl brings back a earphones
+someone feels pleasure
+
+ >>> End context
+when a woman brings back a book
+someone feels pleasure
+
+ >>> End context
+when a boy brings back a bottle
+someone feels pleasure
+
+ >>> End context
+when a colleague brings back a badge
+someone feels pleasure
+
+ >>> End context
+when a woman brings back a list
+someone feels pleasure
+
+ >>> End context
+found , find
+
+ >>> End context
+saw , see
+
+ >>> End context
+lost , lose
+
+ >>> End context
+forgotten , forgive
+
+ >>> End context
+feel , feels
+
+ >>> End context
+
+ >>> End context
+Elisa leaves home
+Elisa goes shopping
+Elisa has to pay
+Elisa looks for her wallet in her bag
+the wallet is not there
+Elisa thinks she has lost it
+inside are her documents and money
+Elisa goes back
+Elisa retraces her steps
+Elisa looks on the ground
+Elisa sees nothing
+Elisa is very worried
+her phone rings
+it is a number she does not know
+Elisa answers
+a man says he has found the wallet
+the man found the number on the library_card
+the man waits for Elisa at the cafe
+Elisa goes to the cafe and takes back her wallet
+? what does Elisa feel
+.wg Elisa
+.prw
+.wg Elisa
+.push_goal
+.ph Elisa looks for her wallet in her bag
+.wg wallet
+.ph the wallet is not there
+.wg wallet
+.ph a man says he has found the wallet
+.wg man
+.wg man
+.ph the man waits for Elisa at the cafe
+.wg Elisa
+.wg  cafe
+.push_goal
+.ggp
+.wg Elisa 
+.ph Elisa goes to the cafe and takes back her wallet
+.wg wallet
+.drop_goal
+.ba
+.wg wallet
+.ph when a man brings back a wallet
+.sctx someone feels pleasure
+someone feels pleasure
+.rip
+.wg feel
+.ph feel , feels
+.wg feels
+.wg feels pleasure
+.drop_goal
+.rw
+
+ >>> End context
+
+ >>> End context
+.logfile off

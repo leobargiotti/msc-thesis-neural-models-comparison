@@ -1,0 +1,93 @@
+
+ >>> End context
+when someone breaks vase of another person
+someone feels pain
+
+ >>> End context
+when someone breaks plate of another person
+someone feels pain
+
+ >>> End context
+when someone breaks model of another person
+someone feels pain
+
+ >>> End context
+when someone breaks painting of another person
+someone feels pain
+
+ >>> End context
+when someone breaks cup of another person
+someone feels pain
+
+ >>> End context
+when someone breaks clock of another person
+someone feels pain
+
+ >>> End context
+feel , feels
+
+ >>> End context
+mother of Carlo has a vase
+the mother tells Carlo to be careful
+Carlo plays with the ball in the house
+Carlo throws the ball
+the ball hits the vase
+the vase falls
+the vase breaks
+Carlo is scared
+Carlo picks up the pieces
+Carlo tries to hide the pieces
+the mother comes home
+the mother does not see the vase
+the mother asks Carlo about the vase
+Carlo does not answer
+the mother sees the ball
+the mother understands the situation
+the mother looks at Carlo
+the mother is not angry
+Carlo sees the disappointment of the mother of Carlo
+? what does Carlo feel
+.wg Carlo
+.prw
+.wg Carlo
+.push_goal
+.ph mother of Carlo has a vase
+.wg  Carlo
+.push_goal
+.ggp
+.wg mother 
+.ph the mother tells Carlo to be careful
+.drop_goal
+.wg Carlo
+.ph Carlo plays with the ball in the house
+.wg Carlo
+.wg  ball
+.push_goal
+.ggp
+.wg Carlo 
+.ph Carlo throws the ball
+.wg ball
+.drop_goal
+.wg ball
+.ph the ball hits the vase
+.wg vase
+.wg vase
+.ph the vase breaks
+.wg vase
+.ba
+.wg vase
+.ph when someone breaks vase of another person
+.sctx someone feels pain
+someone feels pain
+.rip
+.wg feel
+.ph feel , feels
+.wg feels
+.wg feels pain
+.drop_goal
+.rw
+
+ >>> End context
+
+ >>> End context
+.logfile off

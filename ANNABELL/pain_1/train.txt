@@ -1,0 +1,47 @@
+.logfile train_pain_result.txt
+
+.f how_to.txt
+
+
+Paolo is a friend of Federico
+Paolo says a secret to Federico
+Paolo says not talk with anyone
+Federico makes a promise to Paolo
+Federico meets Laura
+Laura asks many questions
+Laura asks news to Federico
+Federico thinks about secret of Paolo
+Federico does not want tell a lie
+Federico tells the secret to Laura
+Federico asks Laura not talk
+the next day Laura talks to all
+all know secret of Paolo
+Paolo hears the other people
+Paolo understands the situation
+Paolo sees Federico at school
+Federico avoids look of Paolo
+Paolo goes near Federico
+Paolo does not say a word
+Paolo looks at Federico
+? what does Paolo feel
+.wg Paolo
+.prw
+.pg Paolo
+.ph Paolo is a friend of Federico
+.ph /Paolo & Federico/Paolo says a secret to Federico//
+.wg /Federico & secret/Federico tells the secret to Laura/Laura/
+.wg /Laura/the next day Laura talks to all/all/
+.wg /all/all know secret of Paolo/secret/
+.ba
+.wg secret
+.ph when a friend tells their secret
+.sctx someone feels pain
+.rip
+.wg /feel//feels/
+.wg feels pain
+.drop_goal
+.rw
+
+
+
+.logfile off
