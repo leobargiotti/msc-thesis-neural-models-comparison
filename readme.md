@@ -1,7 +1,7 @@
 # A comparative analysis of neural cognitive models and neural language models
 
 ## Overview
-This repository contains the data, scripts, and results for my Master's Degree Thesis in Artificial Intelligence and Data Engineering at University of Pisa. 
+This repository contains the data, scripts, and results of my Master's Thesis in Artificial Intelligence and Data Engineering at University of Pisa. 
 The project analyzes and compares the performance and outputs of different models (ANNABELL and SLMs) based on four specific narrative scenarios on themes of pain and pleasure.
 
 ## Repository Structure
